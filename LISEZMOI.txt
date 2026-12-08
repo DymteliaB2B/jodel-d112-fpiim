@@ -1,4 +1,4 @@
-JODEL D112 F-PIIM pour X-Plane 11 - version 0.9.7 (21/11/2026)
+JODEL D112 F-PIIM pour X-Plane 11 - version 0.9.8 (08/12/2026)
 ==========================================================
 
 Jodel D112 n°749, F-PIIM, de l'Aéro-club du Bassin Minier (restauré par ses membres en 2020).
@@ -10,29 +10,48 @@ INSTALLATION
   Testé sur X-Plane 11.50 et suivantes.
 
 CONTENU
-  - Modèle 3D complet, livrée F-PIIM 4K (livrée orange d'origine disponible dans le menu des livrées)
-  - Cockpit 3D du F-PIIM, commandes cliquables, démarrage "cold & dark" possible
-  - Portes animées (poignée sur le montant arrière, ou commandes Door #1 / Door #2)
+  - Modèle 3D complet, livrée F-PIIM 4K ; ancienne livrée jaune du F-PIIM et livrée orange d'origine de helijah
+    dans le menu des livrées, chacune aussi en version HD 8K (environ 45 Mo de mémoire vidéo chacune)
+  - Manuel d'utilisation en PDF à la racine du dossier : Jodel_D112_F-PIIM_Manuel_utilisation.pdf
+  - Planche du F-PIIM refaite d'après les photos de l'avion : tôle alu, anémomètre Winter km/h,
+    radio TRIG TY91 et transpondeur TRIG TT21 (écrans actifs), niveau Badin, compas et sa carte
+    de déviation, contacteur à clé OFF R L BOTH, deux manettes des gaz, fusibles, DÉMARREUR,
+    robinet d'essence sous la planche ; matériaux PBR (reflets du métal, grain du cuir)
+  - Clé des magnétos amovible : posée sur l'appui de la vitre gauche, un clic la met au contact,
+    la molette la tourne (OFF R L BOTH), un cran sous OFF la retire. Sans clé, pas de démarrage
+  - GPS GNS 430 en option (bonus du simulateur) : case de la page 5 du calepin
+  - Commandes cliquables, démarrage "cold & dark" possible
   - Pilote en vue extérieure (celui du Cessna 172 de X-Plane, masqué dans le cockpit)
-  - Calepin sur la cuisse (inter HAUT-PARLEUR / CASQUE) : carburant et charge, masse totale, Vr,
-    option "Casque anti-bruit" qui atténue le moteur dans la cabine (plugin XLua de Laminar inclus,
-    licence MIT : plugins/xlua/LICENSE_XLua.txt)
+  - Calepin (EFB) posé sur le siège droit (un clic le met sur la cuisse, un clic sur la planchette
+    le range) : carburant et charge, masse totale, vitesses du club, "Casque anti-bruit" et son
+    atténuation, "Cales posées" ; check-list ACBM du F-PIIM (procédures normales, 8 pages, flèches ou molette pour
+    feuilleter) ; page 4 : calibration de la manette des gaz (ralenti / plein gaz, utile si la
+    manette a un cran de ralenti, une zone de reverse ou une butee TOGA ; reglage garde pour les vols
+    suivants). Plugin XLua de Laminar inclus, licence MIT : plugins/xlua/LICENSE_XLua.txt
   - Passagère en place droite en vue extérieure (la pilote de l'Aerolite 103 de X-Plane, chargée
     depuis Aircraft/Laminar Research/, comme le pilote)
-  - Calepin page 2 : avec le concours de l'Aéro-Club du Bassin Minier
-  - Sons FMOD : moteur étouffé en cabine, plus fort portes ouvertes
+  - Calepin page 3 : avec le concours de l'Aéro-Club du Bassin Minier
+  - Freins comme sur le F-PIIM : ni freins aux pieds ni frein de parc. Palonnier poussé en butée,
+    la roue de ce côté se bloque (freinage sur les derniers 15 % de la course). Les freins
+    d'X-Plane (touche B, axes de frein, frein de parc) sont sans effet. À la place du frein de
+    parc, des cales : posées d'office au démarrage moteur arrêté, case "Cales posées" du calepin
+  - Sons FMOD : batterie, clé des magnétos, démarreur et ralenti enregistrés sur le F-PIIM
   - Modèle de vol : cotes Jodel officielles, fiche F-PIIM
       masse à vide 327 kg, masse maxi 530 kg, Continental 65 ch à 2300 tr/min,
       57 L de 100LL, VNE 245 km/h, croisière 175 km/h, 25 L/h
 
 DÉMARRAGE MOTEUR ARRÊTÉ
-  1. Fusible ALT 16A enfoncé, batterie sur marche
-  2. Tirette Carbu poussée (mélange riche), Récho poussée, gaz entrouverts
-  3. Magnétos sur 1+2
-  4. Maintenir le bouton DÉMARREUR
-  5. Puis RADIO, VHF et transpondeur
+  0. Robinet carburant sous la planche ouvert (poignée vers le bas)
+  1. Fusible "Charge 15A" enfoncé, inter Batterie sur marche
+  2. Mixture poussée (riche), Réchauf carbu poussé, gaz entrouverts
+  3. Mettre la clé (clic sur la clé posée sur l'appui de la vitre gauche), puis la tourner sur BOTH
+  4. Maintenir le bouton rouge DÉMARREUR
+  5. Puis radio TRIG (bouton SQ) et transpondeur (sur ALT)
+  6. Avant de rouler, retirer les cales (calepin). Pour freiner : palonnier en butée
 
 CRÉDITS
   Modèle 3D d'origine : Emmanuel Baranger (helijah) - http://helijah.free.fr
   Modèle final X-Plane : Dimitri CHEVAILLER
-  Sons : banque FMOD du Cessna 172SP de Laminar Research (X-Plane 11)
+  Sons : enregistres sur le F-PIIM (banque Jodel_FPIIM) : demarreur, prise du moteur et ralenti,
+         interrupteur batterie, cle des magnetos ; au-dessus du ralenti et pour le reste, banque FMOD
+         du Cessna 172SP de Laminar Research (X-Plane 11)

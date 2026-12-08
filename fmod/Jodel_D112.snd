@@ -2,7 +2,10 @@ A
 1000
 ACF_SOUNDS
 
-# Jodel D112 F-PIIM : genere par son_fpiim.py (banque FMOD du Cessna 172SP de Laminar)
+REQUIRES_BANK Jodel_FPIIM.bank
+
+# Jodel D112 F-PIIM : genere par son_fpiim.py (banque FMOD du Cessna 172SP de Laminar,
+# plus la banque Jodel_FPIIM des sons enregistres sur le F-PIIM)
 
 ##### espace sonore de la cabine : depuis l'interieur, les bruits exterieurs sont etouffes
 BEGIN_SOUND_SPACE
@@ -41,20 +44,29 @@ BEGIN_SOUND_ATTACHMENT
 END_SOUND_ATTACHMENT
 
 BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /jodel/demarreur
+	VEH_PART engine 0
+	EVENT_START_COND sim/flightmodel2/engines/starter_is_running[0] == 1
+	EVENT_START_COND sim/flightmodel2/engines/engine_is_burning_fuel[0] == 0
+	EVENT_AUTO_END_FROM_START_COND
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /jodel/moteur_ralenti
+	VEH_PART engine 0
+	PARAM_DREF_IDX 0
+	EVENT_ALLOWED_FOR_AI
+	EVENT_START_COND sim/flightmodel2/engines/engine_is_burning_fuel[0] == 1
+	EVENT_END_COND sim/flightmodel2/engines/engine_is_burning_fuel[0] == 0
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
 	EVENT_NAME /model/cessna_172sp/engine
 	VEH_PART engine 0
 	PARAM_DREF_IDX 0
 	EVENT_ALLOWED_FOR_AI
-	EVENT_START_COND sim/flightmodel2/engines/engine_rotation_speed_rad_sec[0] > 1
-	EVENT_END_COND sim/flightmodel2/engines/engine_rotation_speed_rad_sec[0] < 1
-END_SOUND_ATTACHMENT
-
-BEGIN_SOUND_ATTACHMENT
-	EVENT_NAME /model/cessna_172sp/starter
-	VEH_PART engine 0
-	PARAM_DREF_IDX 0
-	EVENT_ALLOWED_FOR_AI
-	EVENT_START_COND sim/flightmodel2/engines/starter_is_running[0] == 1
+	EVENT_START_COND sim/flightmodel2/engines/engine_rotation_speed_rad_sec[0] > 85
+	EVENT_END_COND sim/flightmodel2/engines/engine_rotation_speed_rad_sec[0] < 80
 END_SOUND_ATTACHMENT
 
 ##### roues (0 = roulette de queue, 1-2 = train principal)
@@ -167,21 +179,15 @@ END_SOUND_ATTACHMENT
 ##### clics du cockpit F-PIIM
 
 BEGIN_SOUND_ATTACHMENT
-	EVENT_NAME /model/cessna_172sp/cockpit/toggle/metal
+	EVENT_NAME /jodel/batterie_on
 	VEH_PART cockpit 0
-	EVENT_START_COND ABS_DELTA=sim/cockpit2/electrical/battery_on[0] != 0
+	EVENT_START_COND DELTA=sim/cockpit2/electrical/battery_on[0] > 0.5
 END_SOUND_ATTACHMENT
 
 BEGIN_SOUND_ATTACHMENT
-	EVENT_NAME /model/cessna_172sp/cockpit/toggle/metal
+	EVENT_NAME /jodel/batterie_off
 	VEH_PART cockpit 0
-	EVENT_START_COND ABS_DELTA=sim/cockpit2/switches/avionics_power_on != 0
-END_SOUND_ATTACHMENT
-
-BEGIN_SOUND_ATTACHMENT
-	EVENT_NAME /model/cessna_172sp/cockpit/toggle/metal
-	VEH_PART cockpit 0
-	EVENT_START_COND ABS_DELTA=sim/cockpit2/switches/generic_lights_switch[31] != 0
+	EVENT_START_COND DELTA=sim/cockpit2/electrical/battery_on[0] < -0.5
 END_SOUND_ATTACHMENT
 
 BEGIN_SOUND_ATTACHMENT
@@ -197,9 +203,15 @@ BEGIN_SOUND_ATTACHMENT
 END_SOUND_ATTACHMENT
 
 BEGIN_SOUND_ATTACHMENT
-	EVENT_NAME /model/cessna_172sp/cockpit/rotary_knob_detent/large
+	EVENT_NAME /jodel/magneto_horaire
 	VEH_PART cockpit 0
-	EVENT_START_COND ABS_DELTA=sim/cockpit2/engine/actuators/ignition_key[0] != 0
+	EVENT_START_COND DELTA=lf71dc/jodel/cle_magnetos > 0.5
+END_SOUND_ATTACHMENT
+
+BEGIN_SOUND_ATTACHMENT
+	EVENT_NAME /jodel/magneto_antihoraire
+	VEH_PART cockpit 0
+	EVENT_START_COND DELTA=lf71dc/jodel/cle_magnetos < -0.5
 END_SOUND_ATTACHMENT
 
 BEGIN_SOUND_ATTACHMENT

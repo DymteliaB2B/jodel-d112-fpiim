@@ -40,3 +40,10 @@
 {47d527df-7792-42e3-a7f3-d4da8520638c} snapshot:/in_cockpit_door_left_open
 {77d2d20d-00d6-4aec-a555-045732bd78cb} snapshot:/in_cockpit
 {eddaadd3-0de5-4954-980f-d2f99736c9fe} bank:/Master Bank
+{db5e4f3e-808e-4306-bb6f-7d8376b49d55} event:/jodel/batterie_off
+{1e5b27dd-ee27-44a9-b170-4cc8bb1c30fa} event:/jodel/batterie_on
+{d47cfa11-0234-4baf-805b-0de34d4a4b91} event:/jodel/demarreur
+{34104ef5-9565-4dd8-b6f2-1961c621f0af} event:/jodel/magneto_antihoraire
+{047ef42b-f247-4da5-aa90-dde3b93efdae} event:/jodel/magneto_horaire
+{5a5c6685-d0e2-4c9e-a53b-c812dd312e15} event:/jodel/moteur_ralenti
+{169f0a58-d7c8-4b0a-a9d4-6766f8195cb5} bank:/Jodel_FPIIM

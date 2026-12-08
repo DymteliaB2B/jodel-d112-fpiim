@@ -117,14 +117,14 @@ P _gear/0/_axiE 0.0
 P _gear/0/_axiN 0.0
 P _gear/0/_axiR 0.0
 P _gear/0/_cyc_time 0.100000001
-P _gear/0/_damp 43.939585985
+P _gear/0/_damp 43.199305001
 P _gear/0/_eagle_claw_deg 0.0
 P _gear/0/_gear_brakes 0
 P _gear/0/_gear_can_retract 0
 P _gear/0/_gear_castors 0
 P _gear/0/_gear_def_empty 0.059055120
 P _gear/0/_gear_def_gross 0.085301840
-P _gear/0/_gear_load_fraction 0.093314643
+P _gear/0/_gear_load_fraction 0.091742506
 P _gear/0/_gear_type 2
 P _gear/0/_gear_x 0.000000000
 P _gear/0/_gear_y -0.984252000
@@ -136,7 +136,7 @@ P _gear/0/_leg_len 1.047410418
 P _gear/0/_lonE -47.665948838
 P _gear/0/_lonN -47.665948838
 P _gear/0/_lonR 0.0
-P _gear/0/_scon 1582.541347946
+P _gear/0/_scon 1555.879165310
 P _gear/0/_stat_def 0.068897640
 P _gear/0/_steerdeg_hispeed 25.000000000
 P _gear/0/_steerdeg_lospeed 25.000000000
@@ -151,14 +151,14 @@ P _gear/1/_axiE 0.0
 P _gear/1/_axiN 0.0
 P _gear/1/_axiR 0.0
 P _gear/1/_cyc_time 0.100000001
-P _gear/1/_damp 160.820553594
+P _gear/1/_damp 161.099406634
 P _gear/1/_eagle_claw_deg 0.0
 P _gear/1/_gear_brakes 1
 P _gear/1/_gear_can_retract 0
 P _gear/1/_gear_castors 0
 P _gear/1/_gear_def_empty 0.104986880
 P _gear/1/_gear_def_gross 0.147637800
-P _gear/1/_gear_load_fraction 0.453342678
+P _gear/1/_gear_load_fraction 0.454128747
 P _gear/1/_gear_type 2
 P _gear/1/_gear_x -3.261154960
 P _gear/1/_gear_y -2.066929200
@@ -170,7 +170,7 @@ P _gear/1/_leg_len 1.287996110
 P _gear/1/_lonE 15.664733026
 P _gear/1/_lonN 15.664733026
 P _gear/1/_lonR 0.0
-P _gear/1/_scon 4363.645318602
+P _gear/1/_scon 4371.211613674
 P _gear/1/_stat_def 0.121391080
 P _gear/1/_steerdeg_hispeed 0.000000000
 P _gear/1/_steerdeg_lospeed 0.000000000
@@ -185,14 +185,14 @@ P _gear/2/_axiE 0.0
 P _gear/2/_axiN 0.0
 P _gear/2/_axiR 0.0
 P _gear/2/_cyc_time 0.100000001
-P _gear/2/_damp 160.820553594
+P _gear/2/_damp 161.099406634
 P _gear/2/_eagle_claw_deg 0.0
 P _gear/2/_gear_brakes 1
 P _gear/2/_gear_can_retract 0
 P _gear/2/_gear_castors 0
 P _gear/2/_gear_def_empty 0.104986880
 P _gear/2/_gear_def_gross 0.147637800
-P _gear/2/_gear_load_fraction 0.453342678
+P _gear/2/_gear_load_fraction 0.454128747
 P _gear/2/_gear_type 2
 P _gear/2/_gear_x 3.261154960
 P _gear/2/_gear_y -2.066929200
@@ -204,7 +204,7 @@ P _gear/2/_leg_len 1.287996110
 P _gear/2/_lonE 15.664733026
 P _gear/2/_lonN 15.664733026
 P _gear/2/_lonR 0.0
-P _gear/2/_scon 4363.645318602
+P _gear/2/_scon 4371.211613674
 P _gear/2/_stat_def 0.121391080
 P _gear/2/_steerdeg_hispeed 0.000000000
 P _gear/2/_steerdeg_lospeed 0.000000000
@@ -331,7 +331,7 @@ P _lite/5/_v10_att_z_acf_prt_ref 7.969999790
 P _lite/5/_v10_is_internal 1450715424
 P _lite/5/_v10_steers_with_gear 0
 P _lite/5/_width 0.0
-P _lite/count 6
+P _lite/count 0
 P _lite_equip/_land_lite_off_on_retract_EQ 0
 P _lite_equip/_taxi_lite_off_on_retract_EQ 0
 P _panel_inst_3d 27
@@ -18419,8 +18419,8 @@ P _wing/0/_yawbr/7 0
 P _wing/0/_yawbr/8 0
 P _wing/0/_yawbr/9 0
 P _wing/0/_yawbr/count 10
-P _wing/10/_Croot 5.610236400
-P _wing/10/_Ctip 3.083989600
+P _wing/10/_Croot 5.521653720
+P _wing/10/_Ctip 3.034777000
 P _wing/10/_afl_file_R0 NACA 23012 (low-moment).afl
 P _wing/10/_afl_file_R1 NACA 23012 (low-moment).afl
 P _wing/10/_afl_file_T0 NACA 23012 (low-moment).afl
@@ -18471,50 +18471,50 @@ P _wing/10/_c_rat_for_RIB/7 1.000000000
 P _wing/10/_c_rat_for_RIB/8 1.000000000
 P _wing/10/_c_rat_for_RIB/9 1.000000000
 P _wing/10/_c_rat_for_RIB/count 11
-P _wing/10/_chord_for_RIB/0 5.610236400
-P _wing/10/_chord_for_RIB/1 5.189195267
+P _wing/10/_chord_for_RIB/0 5.521653720
+P _wing/10/_chord_for_RIB/1 5.107174267
 P _wing/10/_chord_for_RIB/10 2.606410742
-P _wing/10/_chord_for_RIB/2 4.768154133
-P _wing/10/_chord_for_RIB/3 4.347113000
-P _wing/10/_chord_for_RIB/4 3.926071867
-P _wing/10/_chord_for_RIB/5 3.505030733
-P _wing/10/_chord_for_RIB/6 3.083989600
+P _wing/10/_chord_for_RIB/2 4.692694813
+P _wing/10/_chord_for_RIB/3 4.278215360
+P _wing/10/_chord_for_RIB/4 3.863735907
+P _wing/10/_chord_for_RIB/5 3.449256453
+P _wing/10/_chord_for_RIB/6 3.034777000
 P _wing/10/_chord_for_RIB/7 3.236136198
 P _wing/10/_chord_for_RIB/8 3.026214838
 P _wing/10/_chord_for_RIB/9 2.816305399
 P _wing/10/_chord_for_RIB/count 11
 P _wing/10/_crib_x_arm/0 -8.366142000
-P _wing/10/_crib_x_arm/1 -9.202841699
+P _wing/10/_crib_x_arm/1 -9.213718264
 P _wing/10/_crib_x_arm/10 0.000000000
-P _wing/10/_crib_x_arm/2 -10.039541398
-P _wing/10/_crib_x_arm/3 -10.876241097
-P _wing/10/_crib_x_arm/4 -11.712940795
-P _wing/10/_crib_x_arm/5 -12.549640494
-P _wing/10/_crib_x_arm/6 -13.386340193
+P _wing/10/_crib_x_arm/2 -10.061294529
+P _wing/10/_crib_x_arm/3 -10.908870793
+P _wing/10/_crib_x_arm/4 -11.756447058
+P _wing/10/_crib_x_arm/5 -12.604023322
+P _wing/10/_crib_x_arm/6 -13.451599586
 P _wing/10/_crib_x_arm/7 0.000000000
 P _wing/10/_crib_x_arm/8 0.000000000
 P _wing/10/_crib_x_arm/9 0.000000000
 P _wing/10/_crib_x_arm/count 11
 P _wing/10/_crib_y_arm/0 -1.541994800
-P _wing/10/_crib_y_arm/1 -1.333382135
+P _wing/10/_crib_y_arm/1 -1.330670303
 P _wing/10/_crib_y_arm/10 0.000000000
-P _wing/10/_crib_y_arm/2 -1.124769470
-P _wing/10/_crib_y_arm/3 -0.916156805
-P _wing/10/_crib_y_arm/4 -0.707544140
-P _wing/10/_crib_y_arm/5 -0.498931476
-P _wing/10/_crib_y_arm/6 -0.290318811
+P _wing/10/_crib_y_arm/2 -1.119345805
+P _wing/10/_crib_y_arm/3 -0.908021308
+P _wing/10/_crib_y_arm/4 -0.696696811
+P _wing/10/_crib_y_arm/5 -0.485372314
+P _wing/10/_crib_y_arm/6 -0.274047816
 P _wing/10/_crib_y_arm/7 0.000000000
 P _wing/10/_crib_y_arm/8 0.000000000
 P _wing/10/_crib_y_arm/9 0.000000000
 P _wing/10/_crib_y_arm/count 11
 P _wing/10/_crib_z_arm/0 4.429134000
-P _wing/10/_crib_z_arm/1 4.474325968
+P _wing/10/_crib_z_arm/1 4.474913435
 P _wing/10/_crib_z_arm/10 0.000000000
-P _wing/10/_crib_z_arm/2 4.519517935
-P _wing/10/_crib_z_arm/3 4.564709903
-P _wing/10/_crib_z_arm/4 4.609901871
-P _wing/10/_crib_z_arm/5 4.655093839
-P _wing/10/_crib_z_arm/6 4.700285806
+P _wing/10/_crib_z_arm/2 4.520692869
+P _wing/10/_crib_z_arm/3 4.566472304
+P _wing/10/_crib_z_arm/4 4.612251739
+P _wing/10/_crib_z_arm/5 4.658031173
+P _wing/10/_crib_z_arm/6 4.703810608
 P _wing/10/_crib_z_arm/7 0.000000000
 P _wing/10/_crib_z_arm/8 0.000000000
 P _wing/10/_crib_z_arm/9 0.000000000
@@ -18716,7 +18716,7 @@ P _wing/10/_sbrk2/8 0
 P _wing/10/_sbrk2/9 0
 P _wing/10/_sbrk2/count 10
 P _wing/10/_semilen_JND 0.000000000
-P _wing/10/_semilen_SEG 5.173884680
+P _wing/10/_semilen_SEG 5.241141900
 P _wing/10/_slat1/0 0
 P _wing/10/_slat1/1 0
 P _wing/10/_slat1/2 0
@@ -18779,8 +18779,8 @@ P _wing/10/_yawbr/7 0
 P _wing/10/_yawbr/8 0
 P _wing/10/_yawbr/9 0
 P _wing/10/_yawbr/count 10
-P _wing/11/_Croot 5.610236400
-P _wing/11/_Ctip 3.083989600
+P _wing/11/_Croot 5.521653720
+P _wing/11/_Ctip 3.034777000
 P _wing/11/_afl_file_R0 NACA 23012 (low-moment).afl
 P _wing/11/_afl_file_R1 NACA 23012 (low-moment).afl
 P _wing/11/_afl_file_T0 NACA 23012 (low-moment).afl
@@ -18831,50 +18831,50 @@ P _wing/11/_c_rat_for_RIB/7 1.000000000
 P _wing/11/_c_rat_for_RIB/8 1.000000000
 P _wing/11/_c_rat_for_RIB/9 1.000000000
 P _wing/11/_c_rat_for_RIB/count 11
-P _wing/11/_chord_for_RIB/0 5.610236400
-P _wing/11/_chord_for_RIB/1 5.189195267
+P _wing/11/_chord_for_RIB/0 5.521653720
+P _wing/11/_chord_for_RIB/1 5.107174267
 P _wing/11/_chord_for_RIB/10 2.606410742
-P _wing/11/_chord_for_RIB/2 4.768154133
-P _wing/11/_chord_for_RIB/3 4.347113000
-P _wing/11/_chord_for_RIB/4 3.926071867
-P _wing/11/_chord_for_RIB/5 3.505030733
-P _wing/11/_chord_for_RIB/6 3.083989600
+P _wing/11/_chord_for_RIB/2 4.692694813
+P _wing/11/_chord_for_RIB/3 4.278215360
+P _wing/11/_chord_for_RIB/4 3.863735907
+P _wing/11/_chord_for_RIB/5 3.449256453
+P _wing/11/_chord_for_RIB/6 3.034777000
 P _wing/11/_chord_for_RIB/7 3.236136198
 P _wing/11/_chord_for_RIB/8 3.026214838
 P _wing/11/_chord_for_RIB/9 2.816305399
 P _wing/11/_chord_for_RIB/count 11
 P _wing/11/_crib_x_arm/0 8.366142000
-P _wing/11/_crib_x_arm/1 9.202841699
+P _wing/11/_crib_x_arm/1 9.213718264
 P _wing/11/_crib_x_arm/10 0.000000000
-P _wing/11/_crib_x_arm/2 10.039541398
-P _wing/11/_crib_x_arm/3 10.876241097
-P _wing/11/_crib_x_arm/4 11.712940795
-P _wing/11/_crib_x_arm/5 12.549640494
-P _wing/11/_crib_x_arm/6 13.386340193
+P _wing/11/_crib_x_arm/2 10.061294529
+P _wing/11/_crib_x_arm/3 10.908870793
+P _wing/11/_crib_x_arm/4 11.756447058
+P _wing/11/_crib_x_arm/5 12.604023322
+P _wing/11/_crib_x_arm/6 13.451599586
 P _wing/11/_crib_x_arm/7 0.000000000
 P _wing/11/_crib_x_arm/8 0.000000000
 P _wing/11/_crib_x_arm/9 0.000000000
 P _wing/11/_crib_x_arm/count 11
 P _wing/11/_crib_y_arm/0 -1.541994800
-P _wing/11/_crib_y_arm/1 -1.333382135
+P _wing/11/_crib_y_arm/1 -1.330670303
 P _wing/11/_crib_y_arm/10 0.000000000
-P _wing/11/_crib_y_arm/2 -1.124769470
-P _wing/11/_crib_y_arm/3 -0.916156805
-P _wing/11/_crib_y_arm/4 -0.707544140
-P _wing/11/_crib_y_arm/5 -0.498931476
-P _wing/11/_crib_y_arm/6 -0.290318811
+P _wing/11/_crib_y_arm/2 -1.119345805
+P _wing/11/_crib_y_arm/3 -0.908021308
+P _wing/11/_crib_y_arm/4 -0.696696811
+P _wing/11/_crib_y_arm/5 -0.485372314
+P _wing/11/_crib_y_arm/6 -0.274047816
 P _wing/11/_crib_y_arm/7 0.000000000
 P _wing/11/_crib_y_arm/8 0.000000000
 P _wing/11/_crib_y_arm/9 0.000000000
 P _wing/11/_crib_y_arm/count 11
 P _wing/11/_crib_z_arm/0 4.429134000
-P _wing/11/_crib_z_arm/1 4.474325968
+P _wing/11/_crib_z_arm/1 4.474913435
 P _wing/11/_crib_z_arm/10 0.000000000
-P _wing/11/_crib_z_arm/2 4.519517935
-P _wing/11/_crib_z_arm/3 4.564709903
-P _wing/11/_crib_z_arm/4 4.609901871
-P _wing/11/_crib_z_arm/5 4.655093839
-P _wing/11/_crib_z_arm/6 4.700285806
+P _wing/11/_crib_z_arm/2 4.520692869
+P _wing/11/_crib_z_arm/3 4.566472304
+P _wing/11/_crib_z_arm/4 4.612251739
+P _wing/11/_crib_z_arm/5 4.658031173
+P _wing/11/_crib_z_arm/6 4.703810608
 P _wing/11/_crib_z_arm/7 0.000000000
 P _wing/11/_crib_z_arm/8 0.000000000
 P _wing/11/_crib_z_arm/9 0.000000000
@@ -19076,7 +19076,7 @@ P _wing/11/_sbrk2/8 0
 P _wing/11/_sbrk2/9 0
 P _wing/11/_sbrk2/count 10
 P _wing/11/_semilen_JND 0.000000000
-P _wing/11/_semilen_SEG 5.173884680
+P _wing/11/_semilen_SEG 5.241141900
 P _wing/11/_slat1/0 0
 P _wing/11/_slat1/1 0
 P _wing/11/_slat1/2 0
@@ -20219,8 +20219,8 @@ P _wing/18/_yawbr/7 0
 P _wing/18/_yawbr/8 0
 P _wing/18/_yawbr/9 0
 P _wing/18/_yawbr/count 10
-P _wing/8/_Croot 5.610236400
-P _wing/8/_Ctip 5.610236400
+P _wing/8/_Croot 5.521653720
+P _wing/8/_Ctip 5.521653720
 P _wing/8/_afl_file_R0 NACA 23012 (low-moment).afl
 P _wing/8/_afl_file_R1 NACA 23012 (low-moment).afl
 P _wing/8/_afl_file_T0 NACA 23012 (low-moment).afl
@@ -20271,16 +20271,16 @@ P _wing/8/_c_rat_for_RIB/7 1.000000000
 P _wing/8/_c_rat_for_RIB/8 1.000000000
 P _wing/8/_c_rat_for_RIB/9 1.000000000
 P _wing/8/_c_rat_for_RIB/count 11
-P _wing/8/_chord_for_RIB/0 5.610236400
-P _wing/8/_chord_for_RIB/1 5.610236400
+P _wing/8/_chord_for_RIB/0 5.521653720
+P _wing/8/_chord_for_RIB/1 5.521653720
 P _wing/8/_chord_for_RIB/10 4.599999905
-P _wing/8/_chord_for_RIB/2 5.610236400
-P _wing/8/_chord_for_RIB/3 5.610236400
-P _wing/8/_chord_for_RIB/4 5.610236400
-P _wing/8/_chord_for_RIB/5 5.610236400
-P _wing/8/_chord_for_RIB/6 5.610236400
-P _wing/8/_chord_for_RIB/7 5.610236400
-P _wing/8/_chord_for_RIB/8 5.610236400
+P _wing/8/_chord_for_RIB/2 5.521653720
+P _wing/8/_chord_for_RIB/3 5.521653720
+P _wing/8/_chord_for_RIB/4 5.521653720
+P _wing/8/_chord_for_RIB/5 5.521653720
+P _wing/8/_chord_for_RIB/6 5.521653720
+P _wing/8/_chord_for_RIB/7 5.521653720
+P _wing/8/_chord_for_RIB/8 5.521653720
 P _wing/8/_chord_for_RIB/9 4.599999905
 P _wing/8/_chord_for_RIB/count 11
 P _wing/8/_crib_x_arm/0 -1.771653600
@@ -20579,8 +20579,8 @@ P _wing/8/_yawbr/7 0
 P _wing/8/_yawbr/8 0
 P _wing/8/_yawbr/9 0
 P _wing/8/_yawbr/count 10
-P _wing/9/_Croot 5.610236400
-P _wing/9/_Ctip 5.610236400
+P _wing/9/_Croot 5.521653720
+P _wing/9/_Ctip 5.521653720
 P _wing/9/_afl_file_R0 NACA 23012 (low-moment).afl
 P _wing/9/_afl_file_R1 NACA 23012 (low-moment).afl
 P _wing/9/_afl_file_T0 NACA 23012 (low-moment).afl
@@ -20631,16 +20631,16 @@ P _wing/9/_c_rat_for_RIB/7 1.000000000
 P _wing/9/_c_rat_for_RIB/8 1.000000000
 P _wing/9/_c_rat_for_RIB/9 1.000000000
 P _wing/9/_c_rat_for_RIB/count 11
-P _wing/9/_chord_for_RIB/0 5.610236400
-P _wing/9/_chord_for_RIB/1 5.610236400
+P _wing/9/_chord_for_RIB/0 5.521653720
+P _wing/9/_chord_for_RIB/1 5.521653720
 P _wing/9/_chord_for_RIB/10 4.599999905
-P _wing/9/_chord_for_RIB/2 5.610236400
-P _wing/9/_chord_for_RIB/3 5.610236400
-P _wing/9/_chord_for_RIB/4 5.610236400
-P _wing/9/_chord_for_RIB/5 5.610236400
-P _wing/9/_chord_for_RIB/6 5.610236400
-P _wing/9/_chord_for_RIB/7 5.610236400
-P _wing/9/_chord_for_RIB/8 5.610236400
+P _wing/9/_chord_for_RIB/2 5.521653720
+P _wing/9/_chord_for_RIB/3 5.521653720
+P _wing/9/_chord_for_RIB/4 5.521653720
+P _wing/9/_chord_for_RIB/5 5.521653720
+P _wing/9/_chord_for_RIB/6 5.521653720
+P _wing/9/_chord_for_RIB/7 5.521653720
+P _wing/9/_chord_for_RIB/8 5.521653720
 P _wing/9/_chord_for_RIB/9 4.599999905
 P _wing/9/_chord_for_RIB/count 11
 P _wing/9/_crib_x_arm/0 1.771653600
@@ -21014,7 +21014,7 @@ P acf/_Jxx_unitmass 0.0
 P acf/_Jyy_unitmass 0.0
 P acf/_Jzz_unitmass 0.0
 P acf/_Mmo 0.0
-P acf/_RSC_idlespeed_ENGN 500.0
+P acf/_RSC_idlespeed_ENGN 650.000000000
 P acf/_RSC_maxgreen_ENGN 2300.000000000
 P acf/_RSC_mingov_ENGN 0.0
 P acf/_RSC_mingreen_ENGN 2000.000000000
@@ -21921,9 +21921,9 @@ P acf/_camera_offset_the 0.0
 P acf/_cdi_auto_crs_gps0 0
 P acf/_cdi_auto_crs_gps1 0
 P acf/_cgY -0.393700800
-P acf/_cgZ 5.943897828
-P acf/_cgZ_aft 6.280512012
-P acf/_cgZ_fwd 5.438976552
+P acf/_cgZ 5.919980504
+P acf/_cgZ_aft 6.251279728
+P acf/_cgZ_fwd 5.423031670
 P acf/_chaff_max 0
 P acf/_chute_psi/0 0.0
 P acf/_chute_psi/1 0.0
@@ -23220,7 +23220,7 @@ P acf/_gear_pumps 1.0
 P acf/_gear_warn_above_flap_rat 0.500000000
 P acf/_gear_warn_below_kias 85.0
 P acf/_gear_warn_below_thro_pct 50.0
-P acf/_generator_design_rpm_rat 0.250000000
+P acf/_generator_design_rpm_rat 0.552173913
 P acf/_get_tow/0 0.0
 P acf/_get_tow/1 0.0
 P acf/_get_tow/2 0.0
@@ -23367,8 +23367,8 @@ P acf/_hyd_prop_pump_0123/6 0
 P acf/_hyd_prop_pump_0123/7 0
 P acf/_hyd_prop_pump_0123/count 8
 P acf/_hyd_rat_pump_0123 0
-P acf/_idle_rat/0 0.980000019
-P acf/_idle_rat/1 0.980000019
+P acf/_idle_rat/0 1.400000000
+P acf/_idle_rat/1 1.400000000
 P acf/_idle_rat/count 2
 P acf/_incidence_with_flaps 0
 P acf/_inlet_compression_efficiency 0.850000024
@@ -23430,8 +23430,8 @@ P acf/_max_EGT 1450.0
 P acf/_max_ITT 680.0
 P acf/_max_MP_limit 29.899999619
 P acf/_max_bat_amp 60.0
-P acf/_max_gen_amp0 60.0
-P acf/_max_gen_amp_per_gen/0 60.0
+P acf/_max_gen_amp0 15.000000000
+P acf/_max_gen_amp_per_gen/0 15.000000000
 P acf/_max_gen_amp_per_gen/1 0.0
 P acf/_max_gen_amp_per_gen/2 0.0
 P acf/_max_gen_amp_per_gen/3 0.0
@@ -23714,8 +23714,8 @@ P acf/_rudd2_rt 0.0
 P acf/_rudd2_v1 0.0
 P acf/_rudd2_v2 999.0
 P acf/_rudd_def_time 0.0
-P acf/_rudd_lf_trim 6.000000000
-P acf/_rudd_rt_trim 6.000000000
+P acf/_rudd_lf_trim 0.000000000
+P acf/_rudd_rt_trim 0.000000000
 P acf/_rudd_tab 0.029999999
 P acf/_rudd_trim_time 6.0
 P acf/_rudd_with_ailn_rat 0.0
@@ -24186,29 +24186,40 @@ P _obja/6/_v10_att_y_acf_prt_ref 0.000000000
 P _obja/6/_v10_att_z_acf_prt_ref 0.000000000
 P _obja/6/_v10_is_internal -858993460
 P _obja/6/_v10_steers_with_gear 0
-P _obja/7/_obj_flags 1161
-P _obja/7/_v10_att_file_stl ../../Laminar Research/Cessna 172SP/objects/pilot/pilot.obj
+P _obja/7/_obj_flags 1165
+P _obja/7/_v10_att_file_stl Jodel_D112_gps_ecran.obj
 P _obja/7/_v10_att_part -1
 P _obja/7/_v10_att_phi_ref 0.000000000
 P _obja/7/_v10_att_psi_ref 0.000000000
-P _obja/7/_v10_att_the_ref 12.000000000
+P _obja/7/_v10_att_the_ref 0.000000000
 P _obja/7/_v10_att_x_acf_prt_ref 0.000000000
-P _obja/7/_v10_att_y_acf_prt_ref 0.507545948
-P _obja/7/_v10_att_z_acf_prt_ref 2.950787496
+P _obja/7/_v10_att_y_acf_prt_ref 0.000000000
+P _obja/7/_v10_att_z_acf_prt_ref 0.000000000
 P _obja/7/_v10_is_internal 0
 P _obja/7/_v10_steers_with_gear 0
 P _obja/8/_obj_flags 1161
-P _obja/8/_v10_att_file_stl ../../Laminar Research/Aerolite 103/objects/pilot_mina.obj
+P _obja/8/_v10_att_file_stl ../../Laminar Research/Cessna 172SP/objects/pilot/pilot.obj
 P _obja/8/_v10_att_part -1
 P _obja/8/_v10_att_phi_ref 0.000000000
 P _obja/8/_v10_att_psi_ref 0.000000000
-P _obja/8/_v10_att_the_ref 10.000000000
-P _obja/8/_v10_att_x_acf_prt_ref 0.820210000
-P _obja/8/_v10_att_y_acf_prt_ref -0.997375360
-P _obja/8/_v10_att_z_acf_prt_ref 5.649606480
+P _obja/8/_v10_att_the_ref 12.000000000
+P _obja/8/_v10_att_x_acf_prt_ref 0.000000000
+P _obja/8/_v10_att_y_acf_prt_ref 0.507545948
+P _obja/8/_v10_att_z_acf_prt_ref 2.950787496
 P _obja/8/_v10_is_internal 0
 P _obja/8/_v10_steers_with_gear 0
-P _obja/count 9
+P _obja/9/_obj_flags 1161
+P _obja/9/_v10_att_file_stl ../../Laminar Research/Aerolite 103/objects/pilot_mina.obj
+P _obja/9/_v10_att_part -1
+P _obja/9/_v10_att_phi_ref 0.000000000
+P _obja/9/_v10_att_psi_ref 0.000000000
+P _obja/9/_v10_att_the_ref 10.000000000
+P _obja/9/_v10_att_x_acf_prt_ref 0.820210000
+P _obja/9/_v10_att_y_acf_prt_ref -0.997375360
+P _obja/9/_v10_att_z_acf_prt_ref 5.649606480
+P _obja/9/_v10_is_internal 0
+P _obja/9/_v10_steers_with_gear 0
+P _obja/count 10
 PROPERTIES_END
 PANEL_2D_BEGIN
 alt_GA alt_GA
@@ -24297,13 +24308,6 @@ but_battery but_battery.png
 
 but_generator but_generator.png
   POS 1398.000000 69.000000
-  DATAREF 
-  LIGHT_MODE MECHANICAL
-  LIGHT_RHEOSTAT 0
-  BUS_SRC 1
-
-but_nav_light but_nav_light.png
-  POS 1460.000000 69.000000
   DATAREF 
   LIGHT_MODE MECHANICAL
   LIGHT_RHEOSTAT 0

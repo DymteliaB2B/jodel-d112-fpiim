@@ -1,5 +1,6 @@
-Jodel_D112.acf|772707
-Jodel_D112_cockpit.obj|13603880
+Jodel_D112.acf|773026
+Jodel_D112_F-PIIM_Manuel_utilisation.pdf|2953220
+Jodel_D112_cockpit.obj|14535798
 Jodel_D112_icon11.png|160746
 Jodel_D112_icon11_thumb.png|17511
 cockpit/-PANELS-/PANEL.png|296386
@@ -49,19 +50,31 @@ cockpit/standard six/altimeters/alt_GA.txt|135
 cockpit/standard six/turn slip/needle-2.png|3388
 cockpit/standard six/turn slip/needle.png|21304
 cockpit/standard six/turn slip/needle.txt|307
-fmod/GUIDs.txt|3228
-fmod/Jodel_D112.snd|7583
+fmod/GUIDs.txt|3690
+fmod/Jodel_D112.snd|7880
+fmod/Jodel_FPIIM.bank|107616
 fmod/Master Bank.bank|7090848
+liveries/F-PIIM HD 8K/objects/Jodel_D112_livree.dds|44739384
+liveries/F-PIIM ancienne livree jaune HD 8K/Jodel_D112_icon11.png|164497
+liveries/F-PIIM ancienne livree jaune HD 8K/Jodel_D112_icon11_thumb.png|16871
+liveries/F-PIIM ancienne livree jaune HD 8K/objects/Jodel_D112_livree.dds|44739384
+liveries/F-PIIM ancienne livree jaune/Jodel_D112_icon11.png|164497
+liveries/F-PIIM ancienne livree jaune/Jodel_D112_icon11_thumb.png|16871
+liveries/F-PIIM ancienne livree jaune/objects/Jodel_D112_livree.png|5882178
 liveries/Helijah (orange)/objects/Jodel_D112_livree.png|1129381
 objects/Jodel_D112_a65.png|50175
-objects/Jodel_D112_cockpit.png|6308598
+objects/Jodel_D112_cockpit.png|4925947
+objects/Jodel_D112_cockpit_NML.png|1614139
 objects/Jodel_D112_engine.obj|2265652
-objects/Jodel_D112_ext.obj|11683301
-objects/Jodel_D112_glass.obj|278356
-objects/Jodel_D112_glass.png|141
-objects/Jodel_D112_glass_in.obj|656582
-objects/Jodel_D112_livree.png|5805571
-objects/Jodel_D112_livree_NML.png|1031874
+objects/Jodel_D112_ext.obj|11975831
+objects/Jodel_D112_glass.obj|678866
+objects/Jodel_D112_glass.png|166
+objects/Jodel_D112_glass_in.obj|987035
+objects/Jodel_D112_glass_in_NML.png|197
+objects/Jodel_D112_gps_ecran.obj|479
+objects/Jodel_D112_gps_ecran.png|69
+objects/Jodel_D112_livree.png|5729501
+objects/Jodel_D112_livree_NML.png|1044513
 objects/Jodel_D112_propdisc.obj|3926
 objects/Jodel_D112_propdisc.png|5064
 plugins/xlua/64/lin.xpl|624680
@@ -69,7 +82,7 @@ plugins/xlua/64/mac.xpl|619748
 plugins/xlua/64/win.xpl|1059328
 plugins/xlua/LICENSE_XLua.txt|1218
 plugins/xlua/init.lua|11301
-plugins/xlua/scripts/jodel_calepin/jodel_calepin.lua|235
+plugins/xlua/scripts/jodel_calepin/jodel_calepin.lua|11858
 plugins/xlua/scripts/jodel_casque/jodel_casque.lua|2110
 sounds/contact/skid_dry.wav|120952
 sounds/engine/engn1_inn.wav|1667116
